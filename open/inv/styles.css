@@ -1,0 +1,87 @@
+body {
+      font-family: "Comic Sans MS", "Arial", sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      max-width: 400px;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      color: #ff4d6d;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 12px 24px;
+      margin: 10px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    #yesBtn {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: #ccc;
+      color: #333;
+    }
+
+    .confetti {
+      font-size: 32px;
+      animation: pop 1s infinite alternate;
+    }
+
+
+    @keyframes pop {
+      from { transform: scale(1); }
+      to { transform: scale(1.2); }
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); /* 2 columns */
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .food-item {
+      display: flex;
+      flex-direction: column; /* stack image and button vertically */
+      align-items: center;    /* center horizontally */
+    }
+
+    .food-item img {
+      width: 100%;            /* take full width of grid cell */
+      max-width: 180px;       /* optional: limit size so it's not huge */
+      height: auto;
+      aspect-ratio: 4/3;      /* uniform ratio */
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 10px;
+    }
+
+    .nav {
+      width: 100%;             /* make button full width inside grid cell */
+      display: flex;
+      justify-content: center; /* center the button */
+    }
